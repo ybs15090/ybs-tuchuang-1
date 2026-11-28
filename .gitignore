@@ -1,3 +1,5 @@
 .vscode/settings.json
 local/
+
 **/tree.txt
+**/tree.txt.bak
